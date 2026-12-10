@@ -1,6 +1,6 @@
 # steering-dynamics
 
-This repository contains the code for the preprint [Activation Steering and the Dynamics of Language Model Sampling](https://arxiv.org/abs/2612.15310) (Taimeskhanov, Garreau, 2026).
+This repository contains the code for the preprint [Activation Steering and the Dynamics of Language Model Sampling](https://arxiv.org/abs/2612.15310).
 
 | folder | content |
 |---|---|
