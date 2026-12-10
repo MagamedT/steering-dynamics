@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+fig1_tikz/*.aux
+fig1_tikz/*.log
+fig1_tikz/fig1.pdf
+data/gpt_topics_retrained.pt
