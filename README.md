@@ -1,6 +1,6 @@
 # steering-dynamics
 
-This repository contains the code for the paper [Activation Steering and the Dynamics of Language Model Sampling](https://arxiv.org/abs/2612.15310) (Taimeskhanov, Garreau, 2026).
+This repository contains the code for the preprint [Activation Steering and the Dynamics of Language Model Sampling](https://arxiv.org/abs/2612.15310) (Taimeskhanov, Garreau, 2026).
 
 | folder | content |
 |---|---|
@@ -10,4 +10,16 @@ This repository contains the code for the paper [Activation Steering and the Dyn
 
 ```bash
 pip install -r requirements.txt
+```
+## Citation
+
+If you use this code, please use the following to cite our work:
+
+```bibtex
+@article{taimeskhanov2026dynamics,
+  title={Activation Steering and the Dynamics of Language Model Sampling},
+  author={Taimeskhanov, Magamed and Garreau, Damien},
+  journal={arXiv preprint arXiv:2612.15310},
+  year={2026}
+}
 ```
